@@ -1,0 +1,4 @@
+Feature,Model,Precision,Recall,F1
+BoW,MultinomialNB,0.95,0.93,0.98
+TF-IDF,MultinomialNB,1.0,0.75,0.97
+N-grams,MultinomialNB,0.96,0.91,0.98
